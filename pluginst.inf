@@ -1,0 +1,6 @@
+[plugininstall]
+description=HeicView - HEIC/HEIF photos in Lister (uses the codec installed in Windows)
+type=wlx
+file=heicview.wlx
+defaultdir=heicview
+version=1.5.0
